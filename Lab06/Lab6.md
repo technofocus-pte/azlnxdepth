@@ -54,9 +54,13 @@ After completing this lab, you will be able to:
     - Availability options : **No infrastructure redundancy required.**
     - Security Type: Standard
     - Image: **See all image** -\> Search `Azure Linux` and select Azure Linux
+    - Size: **Standard_D2s_v3**
     - Create Key pair
     - Key Pair name: `myKey`
     - **Review + Create**
+	
+	> [!alert] Make sure you change the VM Size from the default value of **Standard_D2s_v5** to **Standard_D2s_v3** to prevent a policy error during VM creation.
+
 
     ![](https://raw.githubusercontent.com/technofocus-pte/azlnxdepth/refs/heads/main/Lab06/media/image3.png)
 
@@ -548,3 +552,6 @@ health. By completing this lab, you gained hands-on experience with
 application modernization, containerization, Azure Container Registry,
 Azure Container Linux, Kubernetes deployment, and secure cloud-native
 application operations in a banking scenario.
+
+
+
